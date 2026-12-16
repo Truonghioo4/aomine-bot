@@ -85,7 +85,7 @@ Numbering shared with `code-style` `tests.md`; keep every Midorima case.
 
 ## dev.md
 
-File: Run dir `dev.md` (xhigh part: `dev-<part>.md`). Only Aomine writes it; readers read one section (`grep -n '^## '`, then offset/limit), never the whole file. Line 1 title, line 2 summary, then `## Progress`, `## Tasks`, `## Root cause` (fix), `## Premise check` (if any), then `## Round` sections, newest first. Plan lives in `## Tasks` (never ticked); status only in `## Progress`, like Sam's `task-status.json`.
+File: Run dir `dev.md` (xhigh part: `dev-<part>.md`). Only Aomine writes it; readers read one section (`grep -n '^## '`, then offset/limit), never the whole file. Line 1 title, line 2 summary, then `## Progress`, `## Tasks`, `## Root cause` (fix), `## Premise check` (if any), then `## Round` sections, newest first. Plan lives in `## Tasks` (never ticked); status only in `## Progress`, like a `task-status.json` file.
 
 ```markdown
 # onboarding-ui / home-checklist · dev
