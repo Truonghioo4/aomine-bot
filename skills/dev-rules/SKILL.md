@@ -44,7 +44,7 @@ Diff spreads into another area: read that section first.
 - Level low has no case file: write at least one test per `**AC-nn**` line of `BRIEF.md`, the AC ID in the test name; Midorima marks an AC without a test `MISSING TEST`.
 - Keep every Midorima case. Cases are written in parallel, so the file may not exist yet: code to the ACs, write tests when Midorima sends the case path. If cases exist from the start, write the red tests before fixing. Group per item 9 of `code-style` `tests.md`: one test or table for several TCs, not one per TC. New unit-case tests must be red on base (Midorima re-checks). Existing cases: rerun, point to the exact test. Case wrong or not unit-testable yet: report why, leave the case file unchanged.
 - Compile, lint changed files, run related tests. Low: report those results. Medium/high: run the full suite once before committing. Paste summary + failures. Run **Self-check before commit** in `code-style` `tests.md`.
-- One commit per round. Stage exactly the declared files; `git add .` and `git add -A` are forbidden. Two-line message, no AI signature.
+- One commit per round. Stage exactly the declared files; `git add .` and `git add -A` are forbidden. Two-line message in short, plain English (common words, no jargon beyond code terms), no AI signature.
 - Report: section `## Round <n> · commit <sha7> · <dd/mm HH:MM>` in `dev.md` (n=0 before the first Round; path in the message), in the fixed Round layout with its caps ([dev.md](reference.md#devmd)): files, checks, self-check, not checked, risks, Used. After review, handle new findings per [Memory in SOUL](../../SOUL.md#memory).
 
 ## Fix tickets
